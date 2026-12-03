@@ -95,7 +95,7 @@ object GoogleDriveHandler {
                 ============================================================
                 QSAM V2.0 - CORE MATHEMATICAL EQUATIONS
                 ============================================================
-                QSAM: Quantum System Access Module (Patent Pending, 13th Chamber LLC)
+                QSAM: Quantum State Amplitude Modulation (Patent Pending, 13th Chamber LLC)
                 
                 CORE BEHAVIOR SHIFT:
                 QSAM calculates dynamic circuit state calibration factors.
